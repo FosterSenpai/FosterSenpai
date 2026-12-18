@@ -1,18 +1,38 @@
+
 # Foster Rae, New Zealand
-Bachelor of Software Engineering · Artificial Intelligence & Cloud Computing  
 
-I enjoy simulation, particularly CA (Cellular Automata), GA (Genetic Algorithms) and evolutionary simulations.  
+Bachelor of Software Engineering — Artificial Intelligence & Cloud Computing
 
-I have a strong interest in robotics, especially IK (Inverse Kinematics) and Arduino-based hardware and software. I completed an Infosys InStep internship in Bangalore focused on robotics.  
+I'm a recent software engineering graduate from New Zealand. I primarily work with Python and C++, and enjoy building things from scratch rather than relying on existing frameworks and engines.
 
-I am always looking to learn more about AI and ML, with a current focus on deep learning.  
+I'm particularly interested in simulations, physics, cellular automata, genetic algorithms and emergent behaviour. I also have a strong interest in robotics, computer vision, machine learning and autonomous systems.
 
-I also enjoy front end graphics and non-web software, games and desktop applications using OpenGL, SFML and Pygame.  
+I completed an Infosys InStep internship in Bengaluru, India, working on robotic speech articulation, servo control, physics simulation and imitation learning.
 
-After a recent networking project and class, I have become very interested in software network architecture and enjoy building projects with network aspects.  
+## What I'm Working On
 
-I am always looking to collaborate on projects in any of the above areas, and open to working in other software or software-adjacent fields too.  
-<!---
-FosterSenpai/FosterSenpai is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- **Sandsmith** — A cell-based physics simulation exploring material interactions, thermodynamics and other physical systems.
+- **MarketAtlas** — A product discovery and price comparison platform for smaller retailers.
+- Contributing to open-source software.
+
+## Technical Interests
+
+- ANY FORM OF CELLULAR AUTOMATA
+- Machine learning, deep learning and computer vision
+- Robotics and autonomous systems
+- Physics and evolutionary simulations
+- Computer graphics and game development
+- Software architecture and networking
+- Aerospace and flight software
+
+## Technologies
+
+- **Languages:** Python, C++, SQL, C#
+- **AI & Data Science:** PyTorch, NumPy, Pandas, OpenCV, MediaPipe
+- **Simulation & Graphics:** PyBullet, Isaac Sim, Pygame, SFML, OpenGL
+- **Backend & Infrastructure:** FastAPI, PostgreSQL, Docker
+- **Development:** Git, Linux, Neovim, Pytest
+
+Outside of software, I'm interested in space exploration, physics, philosophy and the history of computing. I'd love to eventually work in the aerospace industry.
+
+Always keen to collaborate on interesting projects, particularly anything involving robotics, simulation or AI.
