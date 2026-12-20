@@ -3,7 +3,7 @@
 
 Bachelor of Software Engineering — Artificial Intelligence & Cloud Computing
 
-I'm a recent software engineering graduate from New Zealand. I primarily work with Python and C++, and enjoy building things from scratch rather than relying on existing frameworks and engines.
+I'm a recent software engineering graduate from New Zealand. I primarily work with Python and C++.
 
 I'm particularly interested in simulations, physics, cellular automata, genetic algorithms and emergent behaviour. I also have a strong interest in robotics, computer vision, machine learning and autonomous systems.
 
@@ -33,6 +33,4 @@ I completed an Infosys InStep internship in Bengaluru, India, working on robotic
 - **Backend & Infrastructure:** FastAPI, PostgreSQL, Docker
 - **Development:** Git, Linux, Neovim, Pytest
 
-Outside of software, I'm interested in space exploration, physics, philosophy and the history of computing. I'd love to eventually work in the aerospace industry.
-
-Always keen to collaborate on interesting projects, particularly anything involving robotics, simulation or AI.
+Always keen to collaborate on interesting projects, particularly anything involving robotics, simulation or machine learning.
